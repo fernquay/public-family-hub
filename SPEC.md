@@ -21,7 +21,7 @@ nothing to install on their end.
   them. A small routine that serves the whole house lives under `house/` instead
   of under one person.
 - **A home page at the Pages root**: `index.html` at
-  https://markkennethbadilla.github.io/public-family-hub/ lists every published
+  https://fernquay.github.io/public-family-hub/ lists every published
   guide as one card, so `/` is never a 404 (register B22). Add a card when a
   page is added under a person's folder.
   - Template: index.html <- Every Layout, the Center and Stack primitives https://every-layout.dev/layouts/center/
@@ -38,7 +38,7 @@ nothing to install on their end.
   - Reference: house/cat-chicken-care/index.html <- One Page Love, The Queue (serif headings, beige paper, narrow column) https://onepagelove.com/the-queue
 - **Personal errands live in the private twin.** The aunt's EdD decks (they
   named her and her university), their source material and the Design Hearing
-  errand moved to `markkennethbadilla/private-family-hub` on 2026-11-19, and
+  errand moved to `fernquay/private-family-hub` on 2026-11-19, and
   this repo's history was rewritten to drop them.
 - **A README index that always reflects what's in the repo** — every errand gets
   a one-line entry under its person's heading, so Mark can scan the README
@@ -119,11 +119,11 @@ Every invariant and promise above is an item in `specs/requirements.md`, traced 
 
 ## Pages rebuild
 
-Actions is off on this repo (rule 76), so a push does not rebuild Pages. To publish: `gh api -X PUT repos/markkennethbadilla/public-family-hub/actions/permissions -F enabled=true`, `gh api -X POST repos/markkennethbadilla/public-family-hub/pages/builds`, wait for the run to complete, then set `enabled=false` again. No workflow files live in the repo.
+Actions is off on this repo (rule 76), so a push does not rebuild Pages. To publish: `gh api -X PUT repos/fernquay/public-family-hub/actions/permissions -F enabled=true`, `gh api -X POST repos/fernquay/public-family-hub/pages/builds`, wait for the run to complete, then set `enabled=false` again. No workflow files live in the repo.
 
 ## Run and recover
 
-- **Host:** GitHub Pages, legacy build from `main`, `https://markkennethbadilla.github.io/public-family-hub/` (`gh api repos/markkennethbadilla/public-family-hub/pages`: status `built`, read 2026-11-26).
-- **Health address:** `https://markkennethbadilla.github.io/public-family-hub/` answers 200 (static files, no server of ours).
+- **Host:** GitHub Pages, legacy build from `main`, `https://fernquay.github.io/public-family-hub/` (`gh api repos/fernquay/public-family-hub/pages`: status `built`, read 2026-11-26).
+- **Health address:** `https://fernquay.github.io/public-family-hub/` answers 200 (static files, no server of ours).
 - **Outside monitor:** Uptime Kuma at `https://uptime.elunari.uk` (personal-infra spec 003), monitor `public-family-hub (GitHub Pages)`, HTTP 200 every 300 s, no phone page (a family deck host is not urgent); a down state shows on the Uptime Kuma dashboard.
-- **Rollback:** `git revert <bad commit>`, push, then the "Pages rebuild" steps above; `gh api repos/markkennethbadilla/public-family-hub/pages/builds/latest --jq .commit` must name the reverted commit. Dry run 2026-11-26: the latest build read back `61d1676` with no change made; the two later commits touch only the push gate and this spec, so the served files are current.
+- **Rollback:** `git revert <bad commit>`, push, then the "Pages rebuild" steps above; `gh api repos/fernquay/public-family-hub/pages/builds/latest --jq .commit` must name the reverted commit. Dry run 2026-11-26: the latest build read back `61d1676` with no change made; the two later commits touch only the push gate and this spec, so the served files are current.

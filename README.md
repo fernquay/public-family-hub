@@ -2,7 +2,7 @@
 
 Public family errands that carry no personal data, served on GitHub Pages.
 Anything naming a person, their school, documents or errands lives in the
-private twin `markkennethbadilla/private-family-hub`.
+private twin `fernquay/private-family-hub`.
 
 ## Index
 

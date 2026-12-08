@@ -4,7 +4,7 @@ Against the coverage register, skill `cover-the-whole-lifecycle` (rule 114). Sta
 
 - [x] B01 n/a: no features; errands are folders, not code
 - [x] B02 `SPEC.md` (purpose, features, decisions, non-goals, invariants)
-- [x] B03 `gh repo view markkennethbadilla/public-family-hub --json visibility` returns PUBLIC on purpose: GitHub Pages; personal data lives in private-family-hub
+- [x] B03 `gh repo view fernquay/public-family-hub --json visibility` returns PUBLIC on purpose: GitHub Pages; personal data lives in private-family-hub
 - [x] B04 n/a: no code built
 - [x] B05 n/a: static files; row does not apply
 - [x] B06 no secrets in repo; gitleaks runs in the pre-commit hook; `.gitignore` blocks key files
@@ -23,7 +23,7 @@ Against the coverage register, skill `cover-the-whole-lifecycle` (rule 114). Sta
 - [x] B19 n/a: static guides with no software feature to measure; judged by reading (rule 110)
 - [x] B20 `tokens.css` is the one token file; `.stylelintrc.json` (stylelint-declaration-strict-value on colour, font-family, fill, stroke), `stylelint@18.1.0` with the plugin as a Trunk package, run by `block-push-on-findings`; a planted `#fff` was refused
 - [x] B21 n/a: no tests and no code beyond the checklist's local-storage script
-- [x] B22 `index.html`: https://markkennethbadilla.github.io/public-family-hub/ lists every guide
+- [x] B22 `index.html`: https://fernquay.github.io/public-family-hub/ lists every guide
 - [x] B23 `SPEC.md` "Locked decisions": two repos split by data, one folder per person and errand, public for Pages, the README kept by hand, each with the option rejected
 - [x] T23 n/a: no search or retrieval
 - [x] R17 n/a: sends no automated messages

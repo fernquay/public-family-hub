@@ -178,7 +178,7 @@ Needs: impl
 ### spec:recover.1
 `req~spec_recover.1~1`
 
-> **Health address:** `https://markkennethbadilla.github.io/public-family-hub/` answers 200 (static files, no server of ours).
+> **Health address:** `https://fernquay.github.io/public-family-hub/` answers 200 (static files, no server of ours).
 
 Comment:
 source: SPEC.md
@@ -191,7 +191,7 @@ Needs: impl
 ### spec:recover.2
 `req~spec_recover.2~1`
 
-> `gh api repos/markkennethbadilla/public-family-hub/pages/builds/latest --jq .commit` must name the reverted commit.
+> `gh api repos/fernquay/public-family-hub/pages/builds/latest --jq .commit` must name the reverted commit.
 
 Rationale:
 A step of the rollback, read back by whoever runs it; no gate runs a rollback.
@@ -204,7 +204,7 @@ Tags: PARTIAL, beforePARTIAL
 ### spec:history.1
 `req~spec_history.1~1`
 
-> moved to `markkennethbadilla/private-family-hub` on 2026-11-19, and this repo's history was rewritten to drop them.
+> moved to `fernquay/private-family-hub` on 2026-11-19, and this repo's history was rewritten to drop them.
 
 Rationale:
 History: a past move, nothing left to enforce.
