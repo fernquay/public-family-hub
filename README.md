@@ -18,3 +18,7 @@ private twin `fernquay/private-family-hub`.
 1. Has personal data (names, documents, school, addresses)? Put it in
    private-family-hub instead.
 2. Else create `<person>/<short-slug>/`, add output, add a line above.
+
+## Checks
+
+`lefthook.yml` runs Betterleaks on staged files at commit and on the pushed range at push. Run `lefthook install` once per clone.

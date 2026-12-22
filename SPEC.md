@@ -22,14 +22,12 @@ nothing to install on their end.
   of under one person.
 - **A home page at the Pages root**: `index.html` at
   https://fernquay.github.io/public-family-hub/ lists every published
-  guide as one card, so `/` is never a 404 (register B22). Add a card when a
+  guide as one card, so `/` is never a 404. Add a card when a
   page is added under a person's folder.
   - Template: index.html <- Every Layout, the Center and Stack primitives https://every-layout.dev/layouts/center/
   - Reference: index.html <- One Page Love, The Queue (serif headings, beige paper, narrow column) https://onepagelove.com/the-queue
 - **One token file**: `tokens.css` holds every colour and font as a custom
   property; every page links it and its own stylesheet uses only `var()`.
-  Stylelint (`.stylelintrc.json`, plugin stylelint-declaration-strict-value)
-  refuses a raw colour or font in the Trunk gate (register B20).
 - **A daily checklist page for the household**: `house/cat-chicken-care/` is an
   `index.html` plus `page.css` (no build step) organizing the cat and chicken
   feeding by time of day. Its checkboxes persist in the browser's local storage
@@ -96,15 +94,6 @@ nothing to install on their end.
   goes to private-family-hub.
 - No family errand lives outside this repo or private-family-hub.
 
-## Security scan
-
-The Trunk pre-push gate runs Opengrep with the pinned JavaScript and
-TypeScript security rules (mkb-winops spec 060). It scans only files changed
-since origin/main and blocks a push on a new ERROR or WARNING finding. Fix the
-finding, or when it is a false positive put `// nosemgrep: <rule-id>` on the
-line above it, using the short rule id the scan prints. There is no global
-skip.
-
 ## Moving or removing a page
 
 Family members open these pages from links Mark sent them, so a link must keep working.
@@ -112,10 +101,6 @@ Family members open these pages from links Mark sent them, so a link must keep w
 - A moved page leaves a small HTML stub at the old path with `<meta http-equiv="refresh">` and a plain link to the new address (GitHub Pages serves no redirects for a plain-HTML site).
 - A removed page keeps a stub that says where the errand went (for example "moved to a private copy; ask Mark") instead of a 404.
 - The README index changes in the same commit, and any link Mark sent in a chat is replaced there when he next writes to that person.
-
-## Traced requirements
-
-Every invariant and promise above is an item in `specs/requirements.md`, traced on pre-push by Trunk action `trace-on-push`, which then runs `scripts/repo-checks.sh` (repo PUBLIC, Actions off, no workflow files or `package.json`, the README index matches the folder tree both ways).
 
 ## Pages rebuild
 
