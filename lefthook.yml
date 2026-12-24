@@ -1,10 +1,10 @@
-# Maintained checks only, run by lefthook. New clone: `lefthook install`.
-pre-commit:
-  jobs:
-    - name: betterleaks
-      run: betterleaks fs {staged_files} --redact --no-banner
+# Checks come from the shared list; a job of ours would go below it. New clone: `lefthook install`.
+remotes:
+  - git_url: https://github.com/shared-code-checks/code-checks
+    ref: v1
+    refetch_frequency: 24h
 
 pre-push:
   jobs:
-    - name: betterleaks
-      run: betterleaks git . --revision origin/main..HEAD --redact --no-banner
+    - name: shared-checks
+      run: ls "$(git rev-parse --git-path info/lefthook-remotes)"/code-checks-*/lefthook.yml >/dev/null || { echo "Cannot read the shared code checks. Check the network, then run lefthook install"; exit 1; }

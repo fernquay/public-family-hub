@@ -21,4 +21,4 @@ private twin `fernquay/private-family-hub`.
 
 ## Checks
 
-`lefthook.yml` runs Betterleaks on staged files at commit and on the pushed range at push. Run `lefthook install` once per clone.
+`lefthook.yml` takes the shared checks from shared-code-checks/code-checks: Betterleaks on staged files at commit, and on push Betterleaks and checks on what changed. Run `lefthook install` once per clone.
